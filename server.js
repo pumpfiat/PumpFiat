@@ -453,7 +453,7 @@ async function handleApi(req,res,url) {
 
 function publicParticipant(p) {
   const base=process.env.PUMPFIAT_PUBLIC_URL||"";
-  const url=base?`${base.replace(/\/$/,"")}/opportunities/osof-no-code-affiliate-campaign/?ref=${encodeURIComponent(p.referral_code)}`:`/opportunities/osof-no-code-affiliate-campaign/?ref=${encodeURIComponent(p.referral_code)}`;
+  const url=base?`${base.replace(/\/$/,"")}/opportunities/osof-no-code-referral-campaign/?ref=${encodeURIComponent(p.referral_code)}`:`/opportunities/osof-no-code-referral-campaign/?ref=${encodeURIComponent(p.referral_code)}`;
   return {id:p.id,firstName:p.first_name,lastName:p.last_name,referralCode:p.referral_code,referralUrl:url,gumroadAffiliateEmail:p.normalized_gumroad_affiliate_email,gumroadReportedStatus:p.gumroad_reported_status,gumroadVerifiedStatus:p.gumroad_verified_status};
 }
 

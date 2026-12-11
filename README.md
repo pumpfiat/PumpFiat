@@ -1,6 +1,6 @@
 # Pumpfiat website and referral service
 
-Pumpfiat is a static-first marketing and resources site with a small Node.js service for the referral programme. The HTML source remains in the project root and page folders; the build assembles the shared site shell and writes deployable files to `dist/`.
+Pumpfiat is a static-first marketing and resources site with an optional Node.js service for API-enabled referral and admin flows. The Osof No Code referral campaign uses a Google Apps Script web app connected to a Google Sheet; configure its deployment URL in the campaign page before publishing. The HTML source remains in the project root and page folders; the build assembles the shared site shell and writes deployable files to `dist/`.
 
 ## Requirements
 
@@ -13,7 +13,29 @@ Pumpfiat is a static-first marketing and resources site with a small Node.js ser
 PUMPFIAT_ADMIN_PASSWORD='use-a-private-local-password' npm start
 ```
 
-Open `http://127.0.0.1:4174/`. The public campaign is at `/opportunities/osof-no-code-affiliate-campaign/`; the admin interface is at `/admin/`.
+Open `http://127.0.0.1:4174/`. The Osof No Code referral campaign is at `/opportunities/osof-no-code-referral-campaign/`; the admin interface is at `/admin/`. The campaign page posts registrations to the configured Google Apps Script web app. Pumpfiat manually checks referred participants' Gumroad emails against the affiliate sales report.
+
+## Osof No Code referral campaign setup
+
+1. Create a Google Sheet. Open **Extensions → Apps Script**, replace the starter code with [`Code.gs`](opportunities/osof-no-code-referral-campaign/Code.gs), and save it.
+2. In Apps Script, select and run `setup`. Approve the requested Google Sheets access. It creates the `Participants` and `Summary` tabs and their formulas.
+3. Select **Deploy → New deployment → Web app**. Set **Execute as** to yourself and access to **Anyone**, deploy, and copy the URL ending in `/exec`.
+4. In [`index.html`](opportunities/osof-no-code-referral-campaign/index.html), replace `PASTE_YOUR_DEPLOYED_WEB_APP_URL_HERE` with that URL. Rebuild and publish the site.
+5. In `Summary`, each referrer's code, name, email, verified first sales, total earned, amount owed and amount paid are calculated. The formulas used in row 2 are:
+
+   - `A2` (codes with referrals): `=IFERROR(SORT(UNIQUE(FILTER(Participants!G2:G,Participants!G2:G<>""))),"")`
+   - `B2` (name): `=IF(A2="","",IFERROR(INDEX(Participants!B:B,MATCH(A2,Participants!F:F,0))&" "&INDEX(Participants!C:C,MATCH(A2,Participants!F:F,0)),""))`
+   - `C2` (email): `=IF(A2="","",IFERROR(INDEX(Participants!D:D,MATCH(A2,Participants!F:F,0)),""))`
+   - `D2` (verified first sales): `=IF(A2="","",COUNTIFS(Participants!$G:$G,A2,Participants!$H:$H,"Yes"))`
+   - `E2` (total earned): `=IF(A2="","",D2*50)`
+   - `F2` (owed now): `=IF(A2="","",COUNTIFS(Participants!$G:$G,A2,Participants!$H:$H,"Yes",Participants!$I:$I,"No")*50)`
+   - `G2` (paid): `=IF(A2="","",COUNTIFS(Participants!$G:$G,A2,Participants!$H:$H,"Yes",Participants!$I:$I,"Yes")*50)`
+
+   The setup function fills formulas down through row 1001. Copy them farther down if you expect more than 1,000 referrers.
+
+To track separate Nations Hub placements, add one `Participants` row for each code (`PF-NATIONSHUB-WEB`, `PF-NATIONSHUB-WA`, and `PF-NATIONSHUB-TG`). Use the same contact name and email on each row, leave Gumroad Email blank, enter that placement code under **My Referral Code**, and leave **Referred By Code** blank. Keep the Sheet private.
+
+Weekly, open `Participants`, check each referred person's Gumroad email in the affiliate sales report, and set **First Sale Verified** to `Yes` after confirming their first affiliate sale is not refunded or charged back. No additional waiting period applies. For an unpaid verified referral, find the referrer using **Referred By Code**, pay the one-time $50, then set **Reward Paid** to `Yes`. Do not pay a row already marked `Yes`.
 
 `npm start` builds the static site before starting the server. `npm run dev` starts the same server with Node's watch mode. The server binds to `0.0.0.0`; use a firewall or local proxy if it should only be reachable from the local machine.
 

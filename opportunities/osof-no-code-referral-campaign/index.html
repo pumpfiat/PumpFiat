@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Refer Osof No Code affiliates through Pumpfiat. Earn a one-time $50 and one competition entry for each unique person you directly refer who is verified and approved.">
+  <meta name="description" content="Earn a one-time $50 when a person you directly refer makes their first Osof No Code affiliate sale, verified manually by Pumpfiat.">
   <title>Osof No Code Affiliate Referral Campaign — Pumpfiat</title>
-  <meta property="og:title" content="Osof No Code Referral Campaign — $50 per Approved Affiliate">
-  <meta property="og:description" content="Share your Pumpfiat link and earn $50 plus one competition entry for each unique direct referral approved as an Osof No Code affiliate. No product sales required.">
+  <meta property="og:title" content="Osof No Code Referral Campaign — $50 on Their First Sale">
+  <meta property="og:description" content="Earn a one-time $50 after a direct referral's first Osof No Code affiliate sale is manually verified.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="../../assets/logo.png">
   <link rel="icon" type="image/png" href="../../assets/favicon.png">
@@ -18,8 +18,8 @@
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:100px}
     body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--pf-ink);background:#F7F8F8;-webkit-font-smoothing:antialiased}
-    a,button{ -webkit-tap-highlight-color:transparent }
-    a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #48AAB5;outline-offset:3px}
+    a,button{-webkit-tap-highlight-color:transparent}
+    a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #48AAB5;outline-offset:3px}
     button:disabled{opacity:.65;cursor:not-allowed}
     .pf-container{width:min(1180px,calc(100% - 40px));margin-inline:auto}
     .pf-kicker{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--pf-teal)}
@@ -66,22 +66,22 @@
           <div class="flex flex-wrap items-center gap-3">
             <img src="../osof-no-code-logo.webp" alt="Osof No Code logo" class="h-12 w-12 object-contain">
             <span class="rounded-full border border-white/20 px-3 py-1.5 text-xs font-bold text-slate-300">Affiliate Referral Campaign</span>
-            <span id="referralStatus" class="rounded-full bg-emerald-300/10 px-3 py-1.5 text-xs font-extrabold text-emerald-200">Open</span>
+            <span class="rounded-full bg-emerald-300/10 px-3 py-1.5 text-xs font-extrabold text-emerald-200">Open</span>
           </div>
           <p class="mt-7 text-xs font-extrabold uppercase tracking-[.18em] text-[#78CDD5]">Osof No Code · Singapore</p>
-          <h1 id="referralTitle" class="mt-4 max-w-4xl text-5xl font-extrabold leading-[.98] tracking-[-.06em] sm:text-6xl">Refer affiliates.<br><span class="text-[#78CDD5]">Earn $50 + competition entries.</span></h1>
-          <p class="mt-6 max-w-3xl text-lg leading-relaxed text-slate-300">Earn <strong id="heroReward" class="text-white">$50</strong> once for every unique person you directly refer who is verified and approved as an Osof No Code affiliate. Each eligible approved referral also gives you one competition entry. You do not need to promote products or generate sales.</p>
+          <h1 class="mt-4 max-w-4xl text-5xl font-extrabold leading-[.98] tracking-[-.06em] sm:text-6xl">Refer affiliates.<br><span class="text-[#78CDD5]">Earn $50 on their first sale.</span></h1>
+          <p class="mt-6 max-w-3xl text-lg leading-relaxed text-slate-300">Earn a one-time <strong class="text-white">$50</strong> when a person you directly refer makes their first sale through their Osof No Code affiliate link. Pumpfiat checks sales manually using the Gumroad email they register with.</p>
           <div class="mt-8 flex flex-col gap-3 sm:flex-row">
             <a href="#registration" class="inline-flex items-center justify-center rounded-lg bg-[#78CDD5] px-6 py-4 text-sm font-extrabold text-[#142326] transition hover:bg-white">Get my referral link <span class="ml-2" aria-hidden="true">→</span></a>
             <a href="#how-it-works" class="inline-flex items-center justify-center rounded-lg border border-white/25 px-6 py-4 text-sm font-bold text-white transition hover:bg-white/10">See how it works</a>
           </div>
-          <p class="mt-4 text-xs text-slate-400">Gumroad approval is required · A registration or pending application alone does not qualify</p>
+          <p class="mt-4 text-xs text-slate-400">Registration or approval alone does not qualify · Refunded or charged-back sales are excluded</p>
         </div>
         <div class="self-end border border-white/15 bg-white/[0.04] p-6 sm:p-8">
           <span class="text-xs font-extrabold uppercase tracking-wider text-slate-400">One-time direct referral reward</span>
-          <strong id="rewardAmount" class="mt-3 block text-6xl tracking-[-.07em]">$50</strong>
-          <p class="mt-4 border-t border-white/10 pt-4 text-sm leading-relaxed text-slate-300">For each unique direct referral who is verified and approved as an Osof No Code affiliate.</p>
-          <p class="mt-4 border-t border-white/10 pt-4 text-sm leading-relaxed text-slate-300"><strong id="competitionEntries" class="text-white">1 competition entry</strong> for every eligible approved referral. More eligible referrals mean more entries and a better chance to win.</p>
+          <strong class="mt-3 block text-6xl tracking-[-.07em]">$50</strong>
+          <p class="mt-4 border-t border-white/10 pt-4 text-sm leading-relaxed text-slate-300">Paid once after your direct referral's first affiliate sale is manually verified.</p>
+          <p class="mt-4 border-t border-white/10 pt-4 text-sm leading-relaxed text-slate-300">Refunded or charged-back sales do not qualify. There is no additional waiting period.</p>
         </div>
       </div>
     </section>
@@ -89,36 +89,36 @@
     <section id="how-it-works" class="pf-section bg-[#F5F8F8]">
       <div class="pf-container">
         <div class="max-w-2xl">
-          <p class="pf-kicker">Referral-only campaign</p>
-          <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Approval earns the reward—not product sales.</h2>
-          <p class="mt-4 text-base leading-relaxed text-slate-600">A registration alone or pending application does not qualify. Once a unique person you directly referred is verified and approved as an Osof No Code affiliate, you earn one $50 reward and one competition entry. The reward is paid once per eligible approved referral, never per sale.</p>
+          <p class="pf-kicker">Direct referrals only</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Your referral's first sale earns your reward.</h2>
+          <p class="mt-4 text-base leading-relaxed text-slate-600">A registration or Gumroad affiliate approval alone does not earn anything. The person you refer must become an approved Osof No Code affiliate and make a sale through their affiliate link. Pumpfiat verifies the sale manually using their Gumroad email. You do not need to sell or promote products yourself.</p>
         </div>
         <div class="mt-9 grid gap-5 md:grid-cols-2">
           <article class="pf-card p-6 sm:p-8">
             <div class="flex items-center justify-between gap-4"><span class="rounded-full bg-[#E8F4F5] px-3 py-1.5 text-xs font-extrabold uppercase tracking-wider text-[#00778C]">Direct referral reward</span><span class="text-4xl font-extrabold tracking-tight">$50</span></div>
-            <h3 class="mt-5 text-xl font-extrabold">One reward per unique approved affiliate</h3>
-            <p class="mt-3 text-sm leading-relaxed text-slate-600">Your direct referral must register through your Pumpfiat link and receive verified approval as an Osof No Code affiliate. The $50 reward is issued once for that person, regardless of whether they make any product sales.</p>
-            <p class="mt-5 border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500">A signup or pending application does not qualify. Duplicate, self and indirect referrals are not eligible.</p>
+            <h3 class="mt-5 text-xl font-extrabold">One reward per referred person</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">You receive $50 once, after your direct referral makes their first sale as an approved Osof No Code affiliate and Pumpfiat manually verifies it. Later sales by the same person do not earn another referral reward.</p>
+            <p class="mt-5 border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500">Approval alone does not qualify. Duplicate, self and indirect referrals are not eligible.</p>
             <a href="https://osofnotion.gumroad.com/affiliates" target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex font-bold text-[#00778C] underline underline-offset-4">Official Gumroad application ↗</a>
           </article>
           <article class="pf-card p-6 sm:p-8">
-            <div class="flex items-center justify-between gap-4"><span class="rounded-full bg-[#E8F4F5] px-3 py-1.5 text-xs font-extrabold uppercase tracking-wider text-[#00778C]">Referral competition</span><span class="text-4xl font-extrabold tracking-tight">+1</span></div>
-            <h3 class="mt-5 text-xl font-extrabold">One entry for each eligible approval</h3>
-            <p class="mt-3 text-sm leading-relaxed text-slate-600">Each unique, verified and approved person you directly refer earns you one competition entry. The more eligible affiliates you refer, the more entries you accumulate and the better your chances of winning.</p>
-            <p class="mt-5 border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500">Prize and competition timing are governed by the official campaign rules.</p>
+            <div class="flex items-center justify-between gap-4"><span class="rounded-full bg-[#E8F4F5] px-3 py-1.5 text-xs font-extrabold uppercase tracking-wider text-[#00778C]">First verified sale</span><span class="text-4xl font-extrabold tracking-tight">Sale</span></div>
+            <h3 class="mt-5 text-xl font-extrabold">One sale through their affiliate link</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">The referred affiliate's first sale must appear in Gumroad's affiliate sales report.</p>
+            <p class="mt-5 border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500">Refunded or charged-back sales do not qualify. No additional waiting period applies.</p>
           </article>
         </div>
         <div class="mt-8">
           <h3 class="text-xl font-extrabold">How the referral flow works</h3>
           <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            <div class="rounded-xl border border-slate-200 bg-white p-5"><span class="pf-step-number">01</span><h4 class="mt-4 font-extrabold">Register with Pumpfiat</h4><p class="mt-2 text-sm leading-relaxed text-slate-600">Create your participant profile and receive a unique referral link.</p></div>
-            <div class="rounded-xl border border-slate-200 bg-white p-5"><span class="pf-step-number">02</span><h4 class="mt-4 font-extrabold">Share your link directly</h4><p class="mt-2 text-sm leading-relaxed text-slate-600">Invite potential affiliates. Only your direct referrals are counted; there are no multi-level rewards.</p></div>
-            <div class="rounded-xl border border-slate-200 bg-white p-5"><span class="pf-step-number">03</span><h4 class="mt-4 font-extrabold">They apply and get approved</h4><p class="mt-2 text-sm leading-relaxed text-slate-600">Your referral applies separately through Gumroad and must be approved as an Osof No Code affiliate.</p></div>
-            <div class="rounded-xl border border-slate-200 bg-white p-5"><span class="pf-step-number">04</span><h4 class="mt-4 font-extrabold">Earn reward + entry</h4><p class="mt-2 text-sm leading-relaxed text-slate-600">After verification, receive $50 once and one competition entry. Your referral does not need to make sales.</p></div>
+            <div class="rounded-xl border border-slate-200 bg-white p-5"><span class="pf-step-number">01</span><h4 class="mt-4 font-extrabold">Get your link</h4><p class="mt-2 text-sm leading-relaxed text-slate-600">Register to receive your unique referral link.</p></div>
+            <div class="rounded-xl border border-slate-200 bg-white p-5"><span class="pf-step-number">02</span><h4 class="mt-4 font-extrabold">Share it</h4><p class="mt-2 text-sm leading-relaxed text-slate-600">Share your link directly. Only your direct referrals count; there are no multi-level rewards.</p></div>
+            <div class="rounded-xl border border-slate-200 bg-white p-5"><span class="pf-step-number">03</span><h4 class="mt-4 font-extrabold">They register and get approved</h4><p class="mt-2 text-sm leading-relaxed text-slate-600">They register here with their Gumroad email, then apply separately and get approved on Gumroad.</p></div>
+            <div class="rounded-xl border border-slate-200 bg-white p-5"><span class="pf-step-number">04</span><h4 class="mt-4 font-extrabold">They make a sale</h4><p class="mt-2 text-sm leading-relaxed text-slate-600">Pumpfiat manually verifies their first sale. You then earn $50 once.</p></div>
           </div>
         </div>
         <div class="mt-8 rounded-xl border border-[#D4E8EA] bg-white px-5 py-4 text-sm leading-relaxed text-slate-600">
-          <strong class="text-slate-900">Example:</strong> If four unique people you directly refer are each verified and approved as Osof No Code affiliates, you earn four $50 rewards ($200 total) and four competition entries. Their product sales do not affect your reward.
+          <strong class="text-slate-900">Manual verification:</strong> Pumpfiat checks the Gumroad affiliate sales report using the referred person's Gumroad email. Refunded or charged-back sales do not qualify. Nothing is paid automatically, and no payment timing is guaranteed.
         </div>
       </div>
     </section>
@@ -127,58 +127,50 @@
       <div class="mx-auto grid max-w-7xl gap-8 px-5 lg:grid-cols-[.72fr_1.28fr] lg:px-8">
         <div>
           <p class="mb-3 text-xs font-extrabold uppercase tracking-[.18em] text-[#00778C]">Participant registration</p>
-          <h2 class="text-3xl font-extrabold tracking-tight">Start with your referral profile.</h2>
-          <p class="mt-4 max-w-md text-sm leading-relaxed text-slate-600">Register to get your unique Pumpfiat referral link. If someone invited you, their direct referral will be saved with your registration.</p>
+          <h2 class="text-3xl font-extrabold tracking-tight">Get your unique referral link.</h2>
+          <p class="mt-4 max-w-md text-sm leading-relaxed text-slate-600">Register your name and email to get your link. Gumroad email is optional for people who only want to refer; if someone referred you, enter the Gumroad email we can use to verify your sales.</p>
           <div class="mt-7 space-y-3 text-sm text-slate-600">
-            <p class="flex gap-3"><span class="font-extrabold text-[#00778C]">✓</span><span>Your unique link records direct referrals.</span></p>
-            <p class="flex gap-3"><span class="font-extrabold text-[#00778C]">✓</span><span>Only verified approval as an Osof No Code affiliate qualifies.</span></p>
-            <p class="flex gap-3"><span class="font-extrabold text-[#00778C]">✓</span><span>You do not need to promote products or generate sales.</span></p>
+            <p class="flex gap-3"><span class="font-extrabold text-[#00778C]">✓</span><span>Your referral code is created and saved in the campaign Sheet.</span></p>
+            <p class="flex gap-3"><span class="font-extrabold text-[#00778C]">✓</span><span>Your referral earns only after their first verified sale.</span></p>
+            <p class="flex gap-3"><span class="font-extrabold text-[#00778C]">✓</span><span>You do not need to make sales yourself.</span></p>
           </div>
-          <div id="referrerNote" class="mt-5 hidden border-l-4 border-[#00778C] bg-[#F0F7F7] px-4 py-3 text-sm text-slate-700"></div>
+          <div id="referrerNote" class="mt-5 hidden border-l-4 border-[#00778C] bg-[#F0F7F7] px-4 py-3 text-sm text-slate-700" aria-live="polite"></div>
         </div>
         <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_18px_55px_rgba(22,45,51,.07)] sm:p-8">
-          <form id="registrationForm" class="grid gap-4 sm:grid-cols-2">
-            <div><label for="firstName" class="mb-1.5 block text-sm font-bold">First name *</label><input id="firstName" name="firstName" required autocomplete="given-name" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-3 text-sm"></div>
-            <div><label for="lastName" class="mb-1.5 block text-sm font-bold">Last name *</label><input id="lastName" name="lastName" required autocomplete="family-name" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-3 text-sm"></div>
-            <div class="sm:col-span-2"><label for="registrationEmail" class="mb-1.5 block text-sm font-bold">Email address *</label><input id="registrationEmail" name="email" type="email" required autocomplete="email" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-3 text-sm"></div>
-            <input id="referralCode" name="referralCode" type="hidden">
-            <div class="sm:col-span-2"><button id="registrationSubmit" type="submit" class="w-full rounded-lg bg-[#00778C] px-5 py-4 font-extrabold text-white hover:bg-[#00626C]">Create My Referral Account</button></div>
+          <form id="registrationForm" class="grid gap-4 sm:grid-cols-2" method="post" target="registrationResponse">
+            <div><label for="firstName" class="mb-1.5 block text-sm font-bold">First name *</label><input id="firstName" name="firstName" required maxlength="100" autocomplete="given-name" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-3 text-sm"></div>
+            <div><label for="lastName" class="mb-1.5 block text-sm font-bold">Last name *</label><input id="lastName" name="lastName" required maxlength="100" autocomplete="family-name" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-3 text-sm"></div>
+            <div class="sm:col-span-2"><label for="registrationEmail" class="mb-1.5 block text-sm font-bold">Email address *</label><input id="registrationEmail" name="email" type="email" required maxlength="254" autocomplete="email" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-3 text-sm"></div>
+            <div class="sm:col-span-2">
+              <label for="gumroadEmail" class="mb-1.5 block text-sm font-bold">Gumroad email <span id="gumroadRequiredMark" class="hidden">*</span></label>
+              <input id="gumroadEmail" name="gumroadEmail" type="email" maxlength="254" autocomplete="email" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-3 text-sm">
+              <p id="gumroadEmailNote" class="mt-2 text-xs leading-relaxed text-slate-500">Optional if you are registering only to refer. If someone referred you, enter the same email you use for your Gumroad affiliate account so we can check your sales.</p>
+            </div>
+            <input id="referredByCode" name="referredByCode" type="hidden">
+            <div class="absolute -left-[10000px] top-auto h-px w-px overflow-hidden" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="sm:col-span-2"><button id="registrationSubmit" type="submit" class="w-full rounded-lg bg-[#00778C] px-5 py-4 font-extrabold text-white hover:bg-[#00626C]">Create My Referral Link</button></div>
             <p id="registrationStatus" class="sm:col-span-2 hidden rounded-lg px-4 py-3 text-sm" aria-live="polite"></p>
+            <p class="sm:col-span-2 text-xs leading-relaxed text-slate-500">We use your details to create referral links, attribute direct referrals and manually verify eligible sales and rewards. See our <a class="font-bold text-[#00778C] underline" href="/privacy.html">Privacy Policy</a>.</p>
           </form>
+
+          <iframe id="registrationResponse" name="registrationResponse" title="Registration response" class="hidden" aria-hidden="true"></iframe>
 
           <div id="registrationSuccess" class="hidden" aria-live="polite">
             <p class="text-xs font-extrabold uppercase tracking-[.18em] text-[#00778C]">Registration complete</p>
-            <h3 class="mt-3 text-2xl font-extrabold">Your Pumpfiat referral account is ready.</h3>
+            <h3 class="mt-3 text-2xl font-extrabold">Your referral link is ready.</h3>
             <p id="successName" class="mt-3 text-sm font-bold"></p>
             <div class="mt-5 rounded-lg border border-slate-200 bg-white p-4">
               <label for="referralUrl" class="text-xs font-bold uppercase text-slate-500">Your referral link</label>
               <input id="referralUrl" readonly class="mt-2 w-full rounded border border-slate-300 px-3 py-2 text-sm">
               <button id="copyReferral" type="button" class="mt-3 inline-flex w-full items-center justify-center rounded-lg bg-[#1A1A1A] px-4 py-3 text-sm font-extrabold text-white sm:w-auto">Copy my referral link</button>
-              <p id="copyStatus" class="mt-2 text-xs text-slate-500" aria-live="polite">Share this link so direct referrals are attributed to you.</p>
+              <p id="copyStatus" class="mt-2 text-xs text-slate-500" aria-live="polite">Share this link with people you refer directly.</p>
             </div>
-            <div class="mt-6 grid gap-3 sm:grid-cols-2">
-              <a id="successGumroad" href="https://osofnotion.gumroad.com/affiliates" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-[#00778C] px-4 py-3 text-center text-sm font-extrabold text-white">View Gumroad affiliate application</a>
-              <a href="#gumroadDetails" class="rounded-lg border border-slate-300 px-4 py-3 text-center text-sm font-extrabold text-slate-700">Add Gumroad details</a>
-            </div>
-            <ol class="mt-6 space-y-2 text-sm text-slate-600">
-              <li><strong>01.</strong> Your Pumpfiat referral profile is ready.</li>
-              <li><strong>02.</strong> Share your unique link with people interested in becoming Osof No Code affiliates.</li>
-              <li><strong>03.</strong> Each referred person must apply through Gumroad and be approved.</li>
-              <li><strong>04.</strong> Your $50 reward and competition entry do not depend on product sales.</li>
-            </ol>
+            <a href="https://osofnotion.gumroad.com/affiliates" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex w-full items-center justify-center rounded-lg bg-[#00778C] px-4 py-3 text-center text-sm font-extrabold text-white sm:w-auto">Apply on Gumroad ↗</a>
+            <p class="mt-5 text-sm leading-relaxed text-slate-600">You earn $50 once after a person you directly refer makes their first Osof No Code affiliate sale and Pumpfiat verifies it manually.</p>
           </div>
-
-          <form id="gumroadDetails" class="mt-6 hidden grid gap-4 border-t border-slate-200 pt-6 sm:grid-cols-2">
-            <div class="sm:col-span-2">
-              <p class="text-sm font-extrabold">Connect your Gumroad affiliate details</p>
-              <p class="mt-1 text-xs leading-relaxed text-slate-500">Optional: add your own Gumroad affiliate details only if you independently apply. This is not required to refer affiliates or earn campaign rewards.</p>
-            </div>
-            <div class="sm:col-span-2"><label for="gumroadAffiliateEmail" class="mb-1.5 block text-sm font-bold">Gumroad affiliate email</label><input id="gumroadAffiliateEmail" type="email" autocomplete="email" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-3 text-sm"></div>
-            <div><label for="gumroadProfileUrl" class="mb-1.5 block text-sm font-bold">Gumroad profile URL</label><input id="gumroadProfileUrl" type="url" placeholder="https://" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-3 text-sm"></div>
-            <div><label for="gumroadStatus" class="mb-1.5 block text-sm font-bold">Application status</label><select id="gumroadStatus" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-3 text-sm"><option>Not applied</option><option>Application submitted</option><option>Approved</option><option>Rejected</option><option>Needs review</option></select></div>
-            <div class="sm:col-span-2"><button type="submit" class="rounded-lg border border-[#00778C] px-5 py-3 text-sm font-extrabold text-[#00778C]">Save Gumroad Details</button></div>
-            <p id="gumroadStatusMessage" class="sm:col-span-2 hidden text-sm" aria-live="polite"></p>
-          </form>
         </div>
       </div>
     </section>
@@ -187,11 +179,12 @@
       <div class="pf-container">
         <div class="max-w-2xl"><p class="pf-kicker">Frequently asked questions</p><h2 class="mt-3 text-3xl font-extrabold tracking-tight">Good to know before you refer.</h2></div>
         <div class="pf-faq mt-8 grid gap-3">
-          <details class="rounded-xl border border-slate-200 bg-white p-5"><summary class="pr-6 text-sm font-extrabold">Does a registration or pending application qualify?</summary><p class="mt-3 text-sm leading-relaxed text-slate-600">No. Your direct referral must be a unique person whose Osof No Code affiliate application is verified and approved. A Pumpfiat registration or pending Gumroad application alone earns nothing.</p></details>
-          <details class="rounded-xl border border-slate-200 bg-white p-5"><summary class="pr-6 text-sm font-extrabold">Do I need to promote products or generate sales?</summary><p class="mt-3 text-sm leading-relaxed text-slate-600">No. You earn the one-time $50 referral reward and one competition entry when your eligible direct referral is approved. Neither your sales nor the referred affiliate's product sales are required.</p></details>
-          <details class="rounded-xl border border-slate-200 bg-white p-5"><summary class="pr-6 text-sm font-extrabold">Do indirect referrals count?</summary><p class="mt-3 text-sm leading-relaxed text-slate-600">No. Only people directly referred through your unique Pumpfiat link can qualify for your reward and competition entry. There are no multi-level referral rewards.</p></details>
-          <details class="rounded-xl border border-slate-200 bg-white p-5"><summary class="pr-6 text-sm font-extrabold">How do competition entries work?</summary><p class="mt-3 text-sm leading-relaxed text-slate-600">Each eligible, verified and approved direct referral gives you one entry. More eligible approved referrals mean more entries and a better chance to win. Prize and timing details are set out in the official campaign rules.</p></details>
-          <details class="rounded-xl border border-slate-200 bg-white p-5"><summary class="pr-6 text-sm font-extrabold">How does a referred person apply?</summary><p class="mt-3 text-sm leading-relaxed text-slate-600">They register through your Pumpfiat referral link, then apply separately through the <a class="font-bold text-[#00778C] underline" href="https://osofnotion.gumroad.com/affiliates" target="_blank" rel="noopener noreferrer">official Osof No Code Gumroad affiliate page</a>. Their affiliate application must be approved and verified.</p></details>
+          <details class="rounded-xl border border-slate-200 bg-white p-5"><summary class="pr-6 text-sm font-extrabold">Does Gumroad approval alone qualify?</summary><p class="mt-3 text-sm leading-relaxed text-slate-600">No. Registration or affiliate approval alone earns nothing. Your direct referral must make their first sale as an Osof No Code affiliate, and Pumpfiat must verify that sale manually.</p></details>
+          <details class="rounded-xl border border-slate-200 bg-white p-5"><summary class="pr-6 text-sm font-extrabold">Do I need to sell anything myself?</summary><p class="mt-3 text-sm leading-relaxed text-slate-600">No. You do not need to promote products or make sales. The person you refer must become an approved affiliate and make a sale.</p></details>
+          <details class="rounded-xl border border-slate-200 bg-white p-5"><summary class="pr-6 text-sm font-extrabold">Is the reward paid for every sale?</summary><p class="mt-3 text-sm leading-relaxed text-slate-600">No. You receive one $50 reward per referred person, after their first sale through their Gumroad affiliate link is verified. Refunded or charged-back sales do not qualify; later sales do not earn additional referral rewards.</p></details>
+          <details class="rounded-xl border border-slate-200 bg-white p-5"><summary class="pr-6 text-sm font-extrabold">Do indirect referrals count?</summary><p class="mt-3 text-sm leading-relaxed text-slate-600">No. Only people you refer directly count. If someone you referred invites another person, that indirect referral does not earn you a reward. There are no multi-level rewards.</p></details>
+          <details class="rounded-xl border border-slate-200 bg-white p-5"><summary class="pr-6 text-sm font-extrabold">How are sales checked?</summary><p class="mt-3 text-sm leading-relaxed text-slate-600">Pumpfiat manually checks the Gumroad affiliate sales report using the Gumroad email the referred person entered during registration. No sale checks or payments are automated.</p></details>
+          <details class="rounded-xl border border-slate-200 bg-white p-5"><summary class="pr-6 text-sm font-extrabold">How does my referral apply?</summary><p class="mt-3 text-sm leading-relaxed text-slate-600">They register on this page with their name, email and Gumroad email, then apply separately through the <a class="font-bold text-[#00778C] underline" href="https://osofnotion.gumroad.com/affiliates" target="_blank" rel="noopener noreferrer">official Osof No Code Gumroad affiliate page</a>. Their first sale through their affiliate link is what can earn your reward.</p></details>
         </div>
       </div>
     </section>
@@ -200,21 +193,60 @@
       <div class="mx-auto max-w-7xl px-5 lg:px-8">
         <div class="border-l-4 border-slate-300 pl-5">
           <h2 class="text-xl font-extrabold">Eligibility and campaign terms</h2>
-          <p class="mt-3 text-sm leading-relaxed text-slate-600">Eligible locations: <strong id="eligibleCountries">Worldwide</strong>. Each unique person you directly refer must be verified and approved as an Osof No Code affiliate to qualify. You receive one $50 reward and one competition entry for that eligible approval. Registrations, pending applications, duplicate or self-referrals, and indirect referrals do not qualify. Product promotion and sales are not required. Rewards and entries are subject to verification and the official campaign rules; no payment timing or competition outcome is guaranteed.</p>
-          <p id="campaignTerms" class="mt-3 text-sm leading-relaxed text-slate-600">Each eligible approval is counted once. Competition prize and timing details are governed by the official campaign rules.</p>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">You may earn one $50 reward for each unique person you refer directly, only after that person becomes an approved Osof No Code affiliate and makes their first sale through their affiliate link. Pumpfiat manually checks sales using the Gumroad email submitted at registration. Registration or approval alone does not qualify. Refunded or charged-back sales do not qualify, and no additional waiting period applies. Later sales and indirect referrals do not count. No payment timing is guaranteed.</p>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">Apply separately on Gumroad at <a class="font-bold text-[#00778C] underline" href="https://osofnotion.gumroad.com/affiliates" target="_blank" rel="noopener noreferrer">osofnotion.gumroad.com/affiliates</a>. The Gumroad application and any affiliate commissions are separate from this referral campaign.</p>
         </div>
       </div>
     </section>
   </main>
   <footer class="bg-[#1A1A1A] py-8 text-center text-sm text-slate-300">&copy; 2026 Pumpfiat — All Rights Reserved.</footer>
-  <script src="../campaigns.js"></script>
   <script>
-    const referralCampaign=(window.PUMPFIAT_CAMPAIGNS||[]).find(item=>item.id==="osof-no-code-referral-campaign");
-    const gumroadURL=referralCampaign?.externalAffiliateUrl||"https://osofnotion.gumroad.com/affiliates";
-    let participantEditToken="";
-    let participantId=null;
-    let referralPromise=Promise.resolve();
-    const referralCode=(new URLSearchParams(location.search).get("ref")||"").trim();
+    const APPS_SCRIPT_URL="PASTE_YOUR_DEPLOYED_WEB_APP_URL_HERE";
+    const referralStorageKey="pumpfiat_osof_referral_code";
+    const form=document.getElementById("registrationForm");
+    const submitButton=document.getElementById("registrationSubmit");
+    const statusMessage=document.getElementById("registrationStatus");
+    const referrerNote=document.getElementById("referrerNote");
+    const gumroadEmail=document.getElementById("gumroadEmail");
+    const gumroadRequiredMark=document.getElementById("gumroadRequiredMark");
+    const gumroadEmailNote=document.getElementById("gumroadEmailNote");
+    let responseTimer;
+
+    function showStatus(message,isError=false){
+      statusMessage.textContent=message;
+      statusMessage.className=`sm:col-span-2 rounded-lg border px-4 py-3 text-sm ${isError?"border-red-200 bg-red-50 text-red-700":"border-slate-200 bg-slate-50 text-slate-700"}`;
+      statusMessage.classList.remove("hidden");
+    }
+
+    const queryReferrerCode=(new URLSearchParams(location.search).get("ref")||"").trim();
+    let savedReferrerCode="";
+    try{
+      savedReferrerCode=localStorage.getItem(referralStorageKey)||"";
+      if(!savedReferrerCode&&queryReferrerCode){
+        localStorage.setItem(referralStorageKey,queryReferrerCode);
+        savedReferrerCode=queryReferrerCode;
+      }
+    }catch{
+      if(queryReferrerCode){
+        savedReferrerCode=queryReferrerCode;
+        referrerNote.textContent="Your referral code is active for this visit, but this browser could not save it for later. Please complete registration now or reopen the referral link.";
+        referrerNote.classList.remove("hidden");
+      }
+    }
+    document.getElementById("referredByCode").value=savedReferrerCode;
+    function updateGumroadRequirement(){
+      const required=Boolean(savedReferrerCode&&gumroadEmail.dataset.referralValidated==="true");
+      gumroadEmail.required=required;
+      gumroadRequiredMark.classList.toggle("hidden",!savedReferrerCode);
+      gumroadEmailNote.textContent=savedReferrerCode
+        ?"Use the same email you use for your Gumroad affiliate account. We use it to check your sales."
+        :"Optional if you are registering only to refer. If someone referred you, enter the same email you use for your Gumroad affiliate account so we can check your sales.";
+    }
+    updateGumroadRequirement();
+    if(savedReferrerCode&&!referrerNote.textContent){
+      referrerNote.textContent=`You were invited with referral code ${savedReferrerCode}.`;
+      referrerNote.classList.remove("hidden");
+    }
 
     const mobileMenuToggle=document.getElementById("mobileMenuToggle");
     const mobileMenu=document.getElementById("mobileMenu");
@@ -234,66 +266,60 @@
       mobileMenuToggle.textContent="☰";
     }));
 
-    const status=document.getElementById("referralStatus");
-    const isOpen=String(referralCampaign?.status||"").toLowerCase()==="open";
-    status.textContent=referralCampaign?.status||"Unavailable";
-    if(!isOpen)status.className="rounded-full border border-white/20 px-3 py-1.5 text-xs font-extrabold text-slate-200";
-    const rewardAmount=Number(referralCampaign?.rewardAmount)||50;
-    const competitionEntries=Number(referralCampaign?.competitionEntriesPerReferral)||1;
-    document.getElementById("heroReward").textContent=`$${rewardAmount}`;
-    document.getElementById("rewardAmount").textContent=`$${rewardAmount}`;
-    document.getElementById("competitionEntries").textContent=`${competitionEntries} competition ${competitionEntries===1?"entry":"entries"}`;
-    document.getElementById("successGumroad").href=gumroadURL;
-
-    if(referralCode){
-      document.getElementById("referralCode").value=referralCode;
-      referralPromise=fetch("/api/registration/referral",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({referralCode})})
-        .then(async response=>{const data=await response.json();if(!response.ok)throw new Error(data.error||"Invalid referral code");return data;})
-        .then(data=>{
-          if(data.valid){const note=document.getElementById("referrerNote");note.textContent=`You were invited by ${data.referrerName}. Your original referral attribution is preserved.`;note.classList.remove("hidden");}
-          return data;
-        })
-        .catch(error=>{const note=document.getElementById("referrerNote");note.textContent=error.message;note.classList.remove("hidden");return {valid:false,error:error.message};});
-    }
-
-    document.getElementById("registrationForm").addEventListener("submit",async event=>{
-      event.preventDefault();
-      const submit=document.getElementById("registrationSubmit");
-      const formStatus=document.getElementById("registrationStatus");
-      if(!isOpen){formStatus.textContent="This referral campaign is not currently accepting registrations.";formStatus.className="sm:col-span-2 rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-800";formStatus.classList.remove("hidden");return;}
-      submit.disabled=true;
-      submit.textContent="Creating your referral profile...";
-      formStatus.textContent="Please wait while we securely save your details.";
-      formStatus.className="sm:col-span-2 rounded-lg bg-slate-100 px-4 py-3 text-sm text-slate-700";
-      formStatus.classList.remove("hidden");
-      const payload={firstName:document.getElementById("firstName").value,lastName:document.getElementById("lastName").value,email:document.getElementById("registrationEmail").value,referralCode:document.getElementById("referralCode").value,registrationSource:location.pathname};
-      try{
-        if(referralCode){
-          const attribution=await referralPromise;
-          if(!attribution.valid)throw new Error(attribution.error||"We couldn't validate this referral link. Please reload and try again.");
-        }
-        const response=await fetch("/api/register",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
-        const data=await response.json();
-        if(!response.ok)throw new Error(data.error||"Registration failed");
-        participantEditToken=data.editToken;
-        participantId=data.participant.id;
-        const absoluteURL=new URL(data.participant.referralUrl,location.origin).href;
-        document.getElementById("registrationForm").classList.add("hidden");
-        const success=document.getElementById("registrationSuccess");
-        success.classList.remove("hidden");
-        document.getElementById("successName").textContent=`${data.participant.firstName} ${data.participant.lastName}`;
-        document.getElementById("referralUrl").value=absoluteURL;
-        document.getElementById("successGumroad").href=data.gumroadUrl||gumroadURL;
-        document.getElementById("gumroadDetails").classList.remove("hidden");
-        document.getElementById("gumroadAffiliateEmail").value=data.participant.gumroadAffiliateEmail||"";
-        document.getElementById("gumroadStatus").value=data.participant.gumroadReportedStatus||"Not applied";
-        success.scrollIntoView({behavior:"smooth",block:"start"});
-      }catch(error){
-        formStatus.textContent=error.message||"We couldn't complete your registration. Please try again.";
-        formStatus.className="sm:col-span-2 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700";
-        submit.disabled=false;
-        submit.textContent="Create My Referral Account";
+    form.addEventListener("submit",event=>{
+      if(!APPS_SCRIPT_URL.startsWith("https://script.google.com/macros/s/")||!APPS_SCRIPT_URL.endsWith("/exec")){
+        event.preventDefault();
+        showStatus("The registration service has not been configured yet. Please try again later.",true);
+        return;
       }
+      document.getElementById("referredByCode").value=savedReferrerCode;
+      form.action=APPS_SCRIPT_URL;
+      submitButton.disabled=true;
+      submitButton.textContent="Submitting registration...";
+      showStatus("Submitting your registration. Please wait.");
+      window.clearTimeout(responseTimer);
+      responseTimer=window.setTimeout(()=>{
+        submitButton.disabled=false;
+        submitButton.textContent="Create My Referral Link";
+        showStatus("We haven't received a response yet. Your registration may still have reached the Sheet; check with Pumpfiat before submitting again.",true);
+      },45000);
+    });
+
+    window.addEventListener("message",event=>{
+      if(!/^https:\/\/[a-z0-9-]+\.googleusercontent\.com$/i.test(event.origin)||!event.data||typeof event.data.ok!=="boolean")return;
+      window.clearTimeout(responseTimer);
+      if(!event.data.ok){
+        submitButton.disabled=false;
+        submitButton.textContent="Create My Referral Link";
+        if(event.data.code==="GUMROAD_REQUIRED"){
+          gumroadEmail.dataset.referralValidated="true";
+          updateGumroadRequirement();
+          gumroadEmail.focus();
+        }
+        if(event.data.code==="BAD_REFERRAL"){
+          try{localStorage.removeItem(referralStorageKey)}catch{}
+          savedReferrerCode="";
+          delete gumroadEmail.dataset.referralValidated;
+          document.getElementById("referredByCode").value="";
+          referrerNote.textContent="The saved referral code was invalid and has been cleared. You can submit again without a referrer.";
+          referrerNote.classList.remove("hidden");
+          updateGumroadRequirement();
+        }
+        showStatus(event.data.error||"We couldn't save your registration. Please check your details and try again.",true);
+        return;
+      }
+      if(typeof event.data.referralCode!=="string"||typeof event.data.referralLink!=="string"){
+        submitButton.disabled=false;
+        submitButton.textContent="Create My Referral Link";
+        showStatus("The registration service returned an incomplete response. Please contact Pumpfiat before trying again.",true);
+        return;
+      }
+      form.classList.add("hidden");
+      statusMessage.classList.add("hidden");
+      document.getElementById("successName").textContent=`Referral code: ${event.data.referralCode}`;
+      document.getElementById("referralUrl").value=event.data.referralLink;
+      document.getElementById("registrationSuccess").classList.remove("hidden");
+      document.getElementById("registrationSuccess").scrollIntoView({behavior:"smooth",block:"start"});
     });
 
     document.getElementById("copyReferral").addEventListener("click",async()=>{
@@ -301,7 +327,7 @@
       const button=document.getElementById("copyReferral");
       const message=document.getElementById("copyStatus");
       try{
-        if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(input.value);}
+        if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(input.value);
         else{input.focus();input.select();if(!document.execCommand("copy"))throw new Error("Copy unavailable");}
         button.textContent="Copied to clipboard";
         message.textContent="Your referral link is ready to share.";
@@ -310,23 +336,6 @@
         input.focus();
         input.select();
         message.textContent="Select the link above and copy it manually.";
-      }
-    });
-
-    document.getElementById("gumroadDetails").addEventListener("submit",async event=>{
-      event.preventDefault();
-      const message=document.getElementById("gumroadStatusMessage");
-      try{
-        const response=await fetch(`/api/participant/${participantId}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({editToken:participantEditToken,gumroadAffiliateEmail:document.getElementById("gumroadAffiliateEmail").value,profileUrl:document.getElementById("gumroadProfileUrl").value,reportedStatus:document.getElementById("gumroadStatus").value})});
-        const data=await response.json();
-        if(!response.ok)throw new Error(data.error||"Unable to save Gumroad details");
-        message.textContent="Gumroad details saved. An Approved status remains participant-reported until Pumpfiat verifies it.";
-        message.className="sm:col-span-2 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-800";
-        message.classList.remove("hidden");
-      }catch(error){
-        message.textContent=error.message;
-        message.className="sm:col-span-2 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700";
-        message.classList.remove("hidden");
       }
     });
   </script>

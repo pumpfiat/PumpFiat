@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Explore content, referral and affiliate opportunities. Osof No Code's referral campaign offers $50 for each unique direct referral approved as an affiliate,...">
+  <meta name="description" content="Explore content, referral and affiliate opportunities. Earn $50 when a person you directly refer makes their first Osof No Code affiliate sale, verified manu...">
   <meta name="theme-color" content="#F7F7F7">
   <title>Opportunities | Pumpfiat</title>
   <meta property="og:title" content="Opportunities | Pumpfiat">
-  <meta property="og:description" content="Explore content, referral and affiliate opportunities. Osof No Code's referral campaign offers $50 for each unique direct referral approved as an affiliate,...">
+  <meta property="og:description" content="Explore content, referral and affiliate opportunities. Earn $50 when a person you directly refer makes their first Osof No Code affiliate sale, verified manu...">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://pumpfiat.com/assets/logo.png">
   <link rel="icon" type="image/png" href="../assets/favicon.png">
@@ -193,7 +193,7 @@
   <meta property="og:url" content="https://pumpfiat.com/opportunities/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Opportunities | Pumpfiat">
-  <meta name="twitter:description" content="Explore content, referral and affiliate opportunities. Osof No Code's referral campaign offers $50 for each unique direct referral approved as an affiliate,...">
+  <meta name="twitter:description" content="Explore content, referral and affiliate opportunities. Earn $50 when a person you directly refer makes their first Osof No Code affiliate sale, verified manu...">
   <meta name="twitter:image" content="https://pumpfiat.com/assets/logo.png">
   <link rel="canonical" href="https://pumpfiat.com/opportunities/">
   <link rel="stylesheet" href="/assets/site-shell.css">
@@ -258,7 +258,7 @@
     </section>
 
     <div class="ticker" aria-label="Opportunity types">
-      <div class="wrap ticker-inner"><span id="tickerContentRate">✳ $15 / 1,000 qualified views</span><span id="tickerContentMilestone">✳ $150 at 10,000 views</span><span id="tickerReferralReward">✳ $50 per approved direct referral</span><span>✳ Competition entries</span><span>✳ Browse without an account</span></div>
+      <div class="wrap ticker-inner"><span id="tickerContentRate">✳ $15 / 1,000 qualified views</span><span id="tickerContentMilestone">✳ $150 at 10,000 views</span><span id="tickerReferralReward">✳ $50 per verified first sale</span><span>✳ Direct referral rewards</span><span>✳ Browse without an account</span></div>
     </div>
 
     <section class="pad" id="how-it-works">
@@ -301,7 +301,7 @@
           <p class="earn-copy"><strong>Explore different ways to participate.</strong> Create content and build qualified views, refer people who become approved affiliates, or explore other campaigns. Each opportunity has its own eligibility and terms.</p>
           <div class="earn-options">
             <div>Content creation<small id="earnContentReward">$15 per 1,000 qualified views; $150 at 10,000</small></div>
-            <div>Referrals<small id="earnReferralReward">$50 per eligible approved direct referral + one entry</small></div>
+            <div>Referrals<small id="earnReferralReward">$50 after a direct referral's first sale</small></div>
             <div>Affiliate opportunities<small>Commission terms vary by campaign</small></div>
             <div>Campaign-specific requirements<small>Some opportunities require participant registration</small></div>
           </div>
@@ -348,7 +348,7 @@
         if (campaign.rewardType === "per-qualified-views") {
           return `${currency(campaign.rewardRate)} / ${number(campaign.rewardRateViews)} qualified views`;
         }
-        if (campaign.rewardType === "per-approved-referral") return `${currency(campaign.rewardAmount)} per approved referral`;
+        if (campaign.rewardType === "per-first-sale-referral") return `${currency(campaign.rewardAmount)} after a verified first sale`;
         if (campaign.rewardType === "percentage") return `${esc(campaign.rewardAmount)} commission`;
         return esc(campaign.rewardAmount || "See terms");
       };
@@ -356,7 +356,7 @@
         if (campaign.rewardType === "per-qualified-views") {
           return `${currency(campaign.milestoneReward)} at ${number(campaign.milestoneViews)} qualified views`;
         }
-        if (campaign.rewardType === "per-approved-referral") return "One-time reward for a unique, direct affiliate approval";
+        if (campaign.rewardType === "per-first-sale-referral") return "First sale; refunds and chargebacks excluded";
         if (campaign.rewardType === "percentage") return "Subject to affiliate programme terms";
         return "Subject to review and approval";
       };
@@ -386,11 +386,11 @@
           : esc(campaign.clientName || "Partner");
         const status = String(campaign.status || "Check details").toLowerCase().replace(/[^a-z-]/g, "");
         const viewCampaign = campaign.rewardType === "per-qualified-views";
-        const referralCampaign = campaign.rewardType === "per-approved-referral";
+        const referralCampaign = campaign.rewardType === "per-first-sale-referral";
         const firstLabel = viewCampaign ? "Earning rate" : referralCampaign ? "Referral reward" : campaign.rewardType === "percentage" ? "Commission" : "Reward";
-        const secondLabel = viewCampaign ? "10,000-view milestone" : referralCampaign ? "Competition entry" : "Eligibility";
-        const secondValue = viewCampaign ? `${currency(campaign.milestoneReward)} at ${number(campaign.milestoneViews)} qualified views` : referralCampaign ? `${number(campaign.competitionEntriesPerReferral)} entry per approved referral` : "See terms";
-        const secondDetail = viewCampaign ? "Qualified views across eligible videos may be combined" : referralCampaign ? "More eligible referrals earn more entries; sales are not required" : "Review full campaign requirements";
+        const secondLabel = viewCampaign ? "10,000-view milestone" : referralCampaign ? "Qualifying sale" : "Eligibility";
+        const secondValue = viewCampaign ? `${currency(campaign.milestoneReward)} at ${number(campaign.milestoneViews)} qualified views` : referralCampaign ? "First verified sale" : "See terms";
+        const secondDetail = viewCampaign ? "Qualified views across eligible videos may be combined" : referralCampaign ? "First single affiliate sale; refunds and chargebacks excluded" : "Review full campaign requirements";
         return `<article class="campaign" style="--accent:${accent}">
           <div class="ctop"><div><div class="client">${brand}</div><div class="location">${esc(campaign.clientName || "Partner")} · ${esc(campaign.clientLocation || "Global")}</div></div><span class="status ${status}">${esc(campaign.status || "Check details")}</span></div>
           <p class="category">${esc(campaign.category || "Opportunity")}</p><h3>${esc(campaign.title || "Opportunity")}</h3><p class="desc">${esc(campaign.description || "")}</p>
@@ -426,7 +426,7 @@
       search.addEventListener("input", render);
 
       const contentCampaign = campaigns.find(item => item.rewardType === "per-qualified-views");
-      const referralCampaign = campaigns.find(item => item.rewardType === "per-approved-referral");
+      const referralCampaign = campaigns.find(item => item.rewardType === "per-first-sale-referral");
       if (contentCampaign) {
         document.getElementById("earnContentReward").textContent =
           `${currency(contentCampaign.rewardRate)} per ${number(contentCampaign.rewardRateViews)} qualified views; ${currency(contentCampaign.milestoneReward)} at ${number(contentCampaign.milestoneViews)}`;
@@ -437,9 +437,9 @@
       }
       if (referralCampaign) {
         document.getElementById("earnReferralReward").textContent =
-          `${currency(referralCampaign.rewardAmount)} once per unique direct referral approved as an affiliate`;
+          `${currency(referralCampaign.rewardAmount)} after a direct referral's first sale`;
         document.getElementById("tickerReferralReward").textContent =
-          `✳ ${currency(referralCampaign.rewardAmount)} per approved direct referral · ${number(referralCampaign.competitionEntriesPerReferral)} competition entry`;
+          `✳ ${currency(referralCampaign.rewardAmount)} after a verified first sale`;
       }
       feature();
       render();

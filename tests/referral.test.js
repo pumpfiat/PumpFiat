@@ -25,6 +25,7 @@ test("referral attribution is first-touch and ignores client-supplied replacemen
     let result=await request(server,"/api/register",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({firstName:"Sarah",lastName:"One",email:"Sarah@example.com"})});
     assert.equal(result.response.status,201,JSON.stringify(result.data));
     const sarah=result.data.participant;assert.ok(sarah.referralCode.startsWith("PF-SARAH-"));
+    assert.match(sarah.referralUrl,/^\/opportunities\/osof-no-code-referral-campaign\/\?ref=/);
 
     result=await request(server,"/api/register",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({firstName:"Amy",lastName:"Other",email:"Amy@example.com"})});
     assert.equal(result.response.status,201);
