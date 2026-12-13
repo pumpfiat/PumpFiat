@@ -483,15 +483,23 @@
 
       const post = document.createElement('form');
       post.method = 'POST';
-      post.action = 'https://formsubmit.co/pumpfiat@gmail.com';
+      post.action = 'https://api.web3forms.com/submit';
+
+      const accessKey = document.createElement('input');
+      accessKey.type = 'hidden';
+      accessKey.name = 'access_key';
+      accessKey.value = '6afae3ac-a3b6-4c60-a50c-0b18d39c5c5f';
+      post.appendChild(accessKey);
 
       const subj = document.createElement('input');
-      subj.type='hidden'; subj.name='_subject'; subj.value = 'Pumpfiat Onboarding Submission';
+      subj.type='hidden'; subj.name='subject'; subj.value = 'Pumpfiat Onboarding Submission';
       post.appendChild(subj);
 
-      const nocap = document.createElement('input');
-      nocap.type='hidden'; nocap.name='_captcha'; nocap.value='false';
-      post.appendChild(nocap);
+      const replyto = document.createElement('input');
+      replyto.type = 'hidden';
+      replyto.name = 'replyto';
+      replyto.value = data.contact_email || '';
+      post.appendChild(replyto);
 
       Object.keys(data).forEach(k=>{
         const input = document.createElement('input');

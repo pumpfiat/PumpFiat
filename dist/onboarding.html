@@ -245,10 +245,13 @@
         </div>
       </div>
 
-      <form id="onboardForm" class="form-body" novalidate>
+      <form id="onboardForm" action="https://api.web3forms.com/submit" method="POST" class="form-body" novalidate>
+        <input type="hidden" name="access_key" value="6afae3ac-a3b6-4c60-a50c-0b18d39c5c5f" />
+        <input type="hidden" name="subject" value="Pumpfiat business growth project inquiry" />
+        <input type="hidden" name="replyto" />
         <div class="honeypot" aria-hidden="true">
           <label for="company_fax">Fax</label>
-          <input id="company_fax" name="_honey" type="text" tabindex="-1" autocomplete="off" />
+          <input id="company_fax" name="botcheck" type="checkbox" style="display:none" tabindex="-1" autocomplete="off" />
         </div>
 
         <section class="step-panel" data-step="0" aria-labelledby="step-title-0">
@@ -474,9 +477,9 @@
 
   <script>
     (() => {
-      const FORM_ENDPOINT = 'https://formsubmit.co/ajax/sales@pumpfiat.com';
       const DRAFT_KEY = 'pumpfiat_onboarding_draft_v2';
       const form = document.getElementById('onboardForm');
+      const FORM_ENDPOINT = form.action;
       const panels = Array.from(document.querySelectorAll('.step-panel'));
       const indicators = Array.from(document.querySelectorAll('[data-step-indicator]'));
       const progressBar = document.getElementById('progressBar');
@@ -626,7 +629,7 @@
       function saveDraft() {
         const values = {};
         Array.from(form.elements).forEach((field) => {
-          if (!field.name || field.name === '_honey' || field.type === 'submit' || field.type === 'button') return;
+          if (!field.name || field.name === 'botcheck' || field.name === 'access_key' || field.name === 'replyto' || field.type === 'submit' || field.type === 'button') return;
           if (field.type === 'checkbox') {
             if (!values[field.name]) values[field.name] = [];
             if (field.checked) values[field.name].push(field.value);
@@ -651,7 +654,7 @@
           const draft = JSON.parse(saved);
           if (!draft || typeof draft.values !== 'object') return;
           Array.from(form.elements).forEach((field) => {
-            if (!field.name || field.name === '_honey') return;
+            if (!field.name || field.name === 'botcheck' || field.name === 'access_key' || field.name === 'replyto') return;
             const value = draft.values[field.name];
             if (field.type === 'checkbox') field.checked = Array.isArray(value) && value.includes(field.value);
             else if (typeof value === 'string') field.value = value;
@@ -721,10 +724,11 @@
       }
 
       function buildPayload() {
+        form.elements.namedItem('replyto').value = form.elements.namedItem('contact_email').value;
         const payload = {};
         const data = new FormData(form);
         data.forEach((value, key) => {
-          if (key === '_honey') return;
+          if (key === 'botcheck') return;
           const element = Array.from(form.elements).find((field) => field.name === key);
           if (element && element.closest('.conditional-group, #toolsField')?.hidden) return;
           if (key in payload) {
@@ -734,7 +738,6 @@
             payload[key] = value;
           }
         });
-        payload._subject = 'Pumpfiat business growth project inquiry';
         return payload;
       }
 
@@ -765,7 +768,7 @@
       form.addEventListener('submit', async (event) => {
         event.preventDefault();
         if (!validatePanel(panels[currentStep])) return;
-        if (form.elements.namedItem('_honey').value) return;
+        if (form.elements.namedItem('botcheck').checked) return;
 
         submitButton.disabled = true;
         submitButton.textContent = 'Sending request…';
